@@ -52,7 +52,7 @@ This tool offers a quick and safe way to reclaim disk space and keep your develo
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/your-username/py-js-dep-cleaner.git
+   git clone https://github.com/andysenclave/py-js-dep-cleaner.git
    cd py-js-dep-cleaner
    ```
 
